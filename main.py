@@ -24,13 +24,13 @@ else:
  print ('User does not quality for membership discount')
 print(f'Discount:{discount:.2f}')
 
-extra charge = 0 
+extra_charge = 0 
 if show_time == 'Evening' or is_weekend:
  extra_charge = 2
- print('Extra charges will be appiled')
+ print('Extra charges will be applied')
 else:
- print('No extra charges will be appiled')
-print(f'Extra charges:{extra_charges:.2f}')
+ print('No extra charges will be applied')
+print(f'Extra charges:{extra_charge:.2f}')
 
 if age >= 21 or age >=18 and (show_time != 'Evening' or is_member):
  print('Ticket booking condition satisfied')
